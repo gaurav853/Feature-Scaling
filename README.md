@@ -24,7 +24,7 @@ scikit-learn.
 
 ## Notebook
 
-Open `feature_scaling_grammar_corrected.ipynb` to view the explanations
+Open `feature_scaling_N1.ipynb` to view the explanations
 and code examples.
 
 ## Dataset
