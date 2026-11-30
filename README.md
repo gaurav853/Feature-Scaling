@@ -18,7 +18,6 @@ scikit-learn.
 
 ## Libraries Used
 
--   Python
 -   pandas
 -   NumPy
 -   scikit-learn
