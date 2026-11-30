@@ -31,7 +31,7 @@ and code examples.
 ## Dataset
 
 The notebook loads a CSV file named `Feature_Scaling_data.csv`. The
-dataset is not included in this repository by default. To run the
+dataset is included in this repository by default. To run the
 notebook, place the dataset in the appropriate location and update the
 file path in the data-loading cell if necessary.
 
